@@ -30,9 +30,9 @@ export default function Features() {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
         </svg>
       ),
-      title: 'Mantenimiento',
-      description: 'Servicios de mantenimiento continuo para mantener tu terraza en perfectas condiciones.',
-      features: ['Limpieza regular', 'Reparaciones menores', 'Inspecciones anuales']
+      title: 'Vendo Nueces',
+      description: 'Son nueces de la mejor calidad tipo chandler, de las parcelas de buin.',
+      features: ['1kg por $11.000', '1/2kg por $6.000', '1/4kg por $3.500']
     }
   ]
 

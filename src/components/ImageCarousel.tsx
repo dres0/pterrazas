@@ -28,9 +28,9 @@ export default function ImageCarousel() {
     },
     {
       id: 4,
-      src: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
-      alt: 'Terraza minimalista con líneas limpias',
-      title: 'Minimalista'
+      src: '/images/logo_nueces.png',
+      alt: 'De las parcelas de buin',
+      title: 'Vendo Nueces'
     }
   ]
 

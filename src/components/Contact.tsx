@@ -278,7 +278,10 @@ export default function Contact() {
                 Información de Contacto
               </h3>
               <p className="text-lg text-gray-600 mb-8">
-                Estamos disponibles para responder todas tus preguntas y ayudarte a planificar tu proyecto.
+                Estamos disponibles para responder todas tus preguntas y ayudarte a planificar tu proyecto.  
+                <span className="text-red-600 font-semibold">
+                ""Si quiere comprar nueces contate a Moises Ferreira.""
+                </span>
               </p>
             </div>
 
